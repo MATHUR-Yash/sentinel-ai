@@ -4,6 +4,8 @@ An AI security analyst. It reads raw Linux, Windows and firewall logs, finds att
 
 The live dashboard replays one day at a simulated 20-person company with two hidden attacks: an SSH break-in at 02:00, and a phishing email at 09:38 that ends in 2.4 GB of stolen data. The company is simulated. The detection is real and runs on the server.
 
+**[Open the live site](https://sentinelai-ud0h.onrender.com)** (the first visit can take about a minute while the free server wakes up)
+
 **[Watch the 73-second demo](docs/demo.mp4)**
 
 ## Run it
