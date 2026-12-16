@@ -153,7 +153,9 @@ Without an API key the built-in writer produces every report from templates. The
 
 20 automated tests cover the parsers, both attacks, clean days, the model catching something no rule covers, rejected AI reports, uploads, and a full live replay over the WebSocket. GitHub runs them on every push. The Claude API is replaced by a stand-in during tests, so they need no key.
 
-`render.yaml` describes the hosting, so Render can build and run the project from the repository.
+`render.yaml` describes the hosting, so Render can build and run the project from the repository. Its build and start commands were tested on a fresh copy of the repository on Windows; the public deployment itself is still to be done.
+
+`docs/demo.mp4` is a 73-second captioned walkthrough. `scripts/record_demo.py` records it from the running site, so it can be remade after any change.
 
 ## Security choices
 
