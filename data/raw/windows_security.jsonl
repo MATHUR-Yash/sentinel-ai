@@ -1,0 +1,486 @@
+{"TimeCreated": "2026-12-14T00:05:12", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T01:05:04", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T02:05:39", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T03:05:01", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T04:05:04", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T05:05:16", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T06:05:09", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T07:05:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:05:50", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:40:16", "EventID": 4624, "Computer": "WS-10", "TargetUserName": "dev", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:41:58", "EventID": 4625, "Computer": "WS-12", "TargetUserName": "rahul", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:42:12", "EventID": 4624, "Computer": "WS-12", "TargetUserName": "rahul", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:46:25", "EventID": 4624, "Computer": "WS-05", "TargetUserName": "sneha", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:52:09", "EventID": 4624, "Computer": "WS-16", "TargetUserName": "karan", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:54:33", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T08:56:42", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T08:57:16", "EventID": 4625, "Computer": "WS-07", "TargetUserName": "ananya", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T08:57:30", "EventID": 4624, "Computer": "WS-07", "TargetUserName": "ananya", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:02:40", "EventID": 4624, "Computer": "WS-14", "TargetUserName": "priya", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:05:21", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:05:22", "EventID": 4624, "Computer": "WS-20", "TargetUserName": "sameer", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:06:43", "EventID": 4624, "Computer": "WS-08", "TargetUserName": "vikram", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:07:31", "EventID": 4624, "Computer": "WS-01", "TargetUserName": "aman", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:09:29", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T09:16:55", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T09:17:03", "EventID": 4624, "Computer": "WS-19", "TargetUserName": "riya", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:17:39", "EventID": 4624, "Computer": "WS-06", "TargetUserName": "kabir", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:17:50", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T09:20:58", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:22:59", "EventID": 4624, "Computer": "WS-18", "TargetUserName": "neel", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:23:34", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T09:23:39", "EventID": 4624, "Computer": "WS-04", "TargetUserName": "rohan", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:24:45", "EventID": 4625, "Computer": "WS-03", "TargetUserName": "meera", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:24:59", "EventID": 4624, "Computer": "WS-03", "TargetUserName": "meera", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:25:06", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T09:27:39", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "kabir", "LogonType": 3, "IpAddress": "10.20.4.16"}
+{"TimeCreated": "2026-12-14T09:29:40", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T09:30:03", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T09:30:19", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T09:31:42", "EventID": 4624, "Computer": "WS-09", "TargetUserName": "isha", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:33:14", "EventID": 4624, "Computer": "WS-11", "TargetUserName": "nisha", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:33:16", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T09:33:58", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T09:34:00", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T09:35:22", "EventID": 4624, "Computer": "WS-15", "TargetUserName": "pooja", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:35:37", "EventID": 4624, "Computer": "WS-17", "TargetUserName": "divya", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:36:59", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T09:37:21", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T09:37:56", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:38:12", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "winword.exe", "ParentProcessName": "outlook.exe", "CommandLine": "winword.exe \"C:\\Users\\priya\\Downloads\\Invoice_Dec.docm\""}
+{"TimeCreated": "2026-12-14T09:38:41", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "powershell.exe", "ParentProcessName": "winword.exe", "CommandLine": "powershell.exe -nop -w hidden -enc <base64 payload removed from sample>"}
+{"TimeCreated": "2026-12-14T09:39:20", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T09:40:31", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "nisha", "LogonType": 3, "IpAddress": "10.20.4.21"}
+{"TimeCreated": "2026-12-14T09:40:50", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:41:05", "EventID": 4698, "Computer": "WS-14", "TargetUserName": "priya", "TaskName": "WinUpdateSvc", "TaskContent": "run C:\\Users\\Public\\upd.exe at logon"}
+{"TimeCreated": "2026-12-14T09:42:50", "EventID": 4624, "Computer": "WS-02", "TargetUserName": "arjun", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:44:01", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rahul", "LogonType": 3, "IpAddress": "10.20.4.22"}
+{"TimeCreated": "2026-12-14T09:44:24", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T09:44:40", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:44:47", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T09:44:48", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T09:44:54", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T09:46:30", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T09:46:52", "EventID": 5145, "Computer": "FS-02", "TargetUserName": "priya", "ShareName": "ADMIN$", "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T09:46:55", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:49:20", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T09:49:24", "EventID": 4625, "Computer": "WS-13", "TargetUserName": "tara", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:49:38", "EventID": 4624, "Computer": "WS-13", "TargetUserName": "tara", "LogonType": 2, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T09:49:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T09:50:10", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:51:18", "EventID": 10, "Computer": "FS-02", "TargetUserName": "priya", "SourceImage": "rundll32.exe", "TargetImage": "lsass.exe", "GrantedAccess": "0x1410"}
+{"TimeCreated": "2026-12-14T09:51:22", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T09:53:38", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T09:53:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T09:55:02", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:05", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:12", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:15", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:19", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:25", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:31", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:37", "EventID": 4625, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:55:42", "EventID": 4624, "Computer": "DC-01", "TargetUserName": "svc_backup", "LogonType": 3, "IpAddress": "10.20.1.22"}
+{"TimeCreated": "2026-12-14T09:57:37", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T09:57:48", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:01:05", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:02:16", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "pooja", "LogonType": 3, "IpAddress": "10.20.4.25"}
+{"TimeCreated": "2026-12-14T10:02:59", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T10:03:52", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:05:23", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T10:07:21", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:09:03", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:11:40", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T10:13:19", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T10:14:35", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:15:38", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T10:16:06", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:16:47", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:17:28", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:20:52", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:21:18", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T10:21:44", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T10:22:58", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:24:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "dev", "LogonType": 3, "IpAddress": "10.20.4.20"}
+{"TimeCreated": "2026-12-14T10:25:12", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T10:27:37", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:28:15", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:28:44", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:29:19", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:29:54", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:32:13", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T10:34:44", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T10:35:24", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T10:37:01", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T10:37:14", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:37:26", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:37:31", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T10:38:07", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:40:17", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:42:00", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "powershell.exe", "ParentProcessName": "explorer.exe", "CommandLine": "powershell.exe Get-Service | Where Status -eq Stopped"}
+{"TimeCreated": "2026-12-14T10:42:30", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:46:32", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T10:47:12", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:48:29", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T10:49:08", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T10:50:56", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:53:19", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:54:05", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "nisha", "LogonType": 3, "IpAddress": "10.20.4.21"}
+{"TimeCreated": "2026-12-14T10:54:17", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:55:10", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T10:56:49", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T10:58:03", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T11:00:55", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:03:03", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T11:04:08", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T11:05:04", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:05:18", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T11:05:44", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T11:07:48", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:08:16", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:08:32", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:11:21", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T11:12:29", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:13:51", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T11:14:45", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:16:11", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:19:17", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:21:12", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sameer", "LogonType": 3, "IpAddress": "10.20.4.30"}
+{"TimeCreated": "2026-12-14T11:22:20", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "meera", "LogonType": 3, "IpAddress": "10.20.4.13"}
+{"TimeCreated": "2026-12-14T11:23:04", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T11:23:54", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:23:54", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T11:25:30", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "kabir", "LogonType": 3, "IpAddress": "10.20.4.16"}
+{"TimeCreated": "2026-12-14T11:26:36", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T11:27:30", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:29:51", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T11:30:24", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:30:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "ananya", "LogonType": 3, "IpAddress": "10.20.4.17"}
+{"TimeCreated": "2026-12-14T11:31:34", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T11:33:58", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:34:14", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T11:35:35", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:36:03", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T11:36:21", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T11:36:46", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T11:38:03", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T11:42:46", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:43:19", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:44:35", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T11:45:14", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T11:46:13", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T11:48:22", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "kabir", "LogonType": 3, "IpAddress": "10.20.4.16"}
+{"TimeCreated": "2026-12-14T11:48:26", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:49:04", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T11:49:05", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T11:49:16", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:50:41", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T11:53:39", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sameer", "LogonType": 3, "IpAddress": "10.20.4.30"}
+{"TimeCreated": "2026-12-14T11:54:43", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T11:54:48", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "dev", "LogonType": 3, "IpAddress": "10.20.4.20"}
+{"TimeCreated": "2026-12-14T11:56:20", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T11:58:44", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:00:28", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:01:15", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:03:05", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:03:23", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T12:04:09", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:05:18", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T12:09:18", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T12:10:46", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:10:55", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:12:38", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:13:34", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:13:40", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:13:59", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:17:04", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T12:19:04", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:19:54", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:20:45", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T12:21:06", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:22:06", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T12:23:08", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T12:24:55", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T12:26:47", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T12:27:03", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:27:48", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T12:28:10", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:28:38", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:35:16", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:35:24", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T12:35:25", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:35:51", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:37:11", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T12:37:29", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:37:44", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T12:39:21", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T12:40:33", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T12:41:41", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:41:42", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T12:43:32", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T12:43:58", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:45:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T12:50:54", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:52:20", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T12:53:29", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:54:23", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T12:57:40", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T12:57:43", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T12:59:33", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T13:00:55", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:01:01", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:02:00", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "powershell.exe", "ParentProcessName": "explorer.exe", "CommandLine": "powershell.exe Get-Service | Where Status -eq Stopped"}
+{"TimeCreated": "2026-12-14T13:02:34", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T13:04:21", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T13:04:59", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:05:13", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T13:05:15", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:07:01", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T13:07:11", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T13:08:13", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T13:09:01", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:09:22", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T13:10:33", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T13:10:42", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T13:12:08", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:12:59", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T13:14:58", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:16:44", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:17:02", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:17:26", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T13:18:21", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:18:47", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T13:19:47", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T13:20:10", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "pooja", "LogonType": 3, "IpAddress": "10.20.4.25"}
+{"TimeCreated": "2026-12-14T13:21:11", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T13:21:20", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T13:22:22", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:23:09", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:23:42", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T13:25:34", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:26:26", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T13:27:52", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T13:28:09", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:28:33", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:33:15", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T13:34:49", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:35:42", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T13:37:47", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "ananya", "LogonType": 3, "IpAddress": "10.20.4.17"}
+{"TimeCreated": "2026-12-14T13:38:33", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T13:39:26", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T13:39:39", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T13:40:47", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T13:42:01", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T13:42:57", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:46:41", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T13:50:53", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T13:51:47", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T13:52:37", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:55:59", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T13:57:17", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T13:58:24", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T14:00:36", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:05:44", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T14:05:52", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:06:04", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:06:22", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:06:30", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T14:08:14", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T14:11:01", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:11:01", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:11:40", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:11:47", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:13:39", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:14:02", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T14:14:34", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:15:07", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T14:16:00", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "powershell.exe", "ParentProcessName": "explorer.exe", "CommandLine": "powershell.exe Get-Service | Where Status -eq Stopped"}
+{"TimeCreated": "2026-12-14T14:17:26", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T14:18:45", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:19:40", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T14:22:47", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:23:12", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:23:33", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:26:03", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:26:51", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:28:44", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:31:08", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:31:48", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T14:32:11", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T14:34:52", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T14:34:56", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:35:15", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T14:37:36", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:37:50", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:40:53", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T14:42:04", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:43:39", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:44:00", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:44:15", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T14:44:37", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T14:45:38", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T14:46:30", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T14:47:33", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:49:40", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:52:21", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T14:54:38", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:54:57", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T14:55:09", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:55:16", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T14:57:53", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T14:59:17", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T14:59:26", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T15:02:33", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "ananya", "LogonType": 3, "IpAddress": "10.20.4.17"}
+{"TimeCreated": "2026-12-14T15:03:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T15:04:03", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T15:04:32", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T15:04:58", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T15:05:17", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:05:34", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T15:05:39", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T15:05:50", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T15:06:13", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:07:07", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:11:20", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rahul", "LogonType": 3, "IpAddress": "10.20.4.22"}
+{"TimeCreated": "2026-12-14T15:12:02", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T15:12:12", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:13:08", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "isha", "LogonType": 3, "IpAddress": "10.20.4.19"}
+{"TimeCreated": "2026-12-14T15:13:11", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:16:00", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "powershell.exe", "ParentProcessName": "explorer.exe", "CommandLine": "powershell.exe Get-Service | Where Status -eq Stopped"}
+{"TimeCreated": "2026-12-14T15:16:55", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:17:28", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:18:58", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:20:11", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T15:21:34", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T15:21:52", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:22:02", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:22:41", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:24:23", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:25:32", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T15:26:04", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:29:03", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:32:13", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T15:33:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T15:33:46", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:33:49", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:34:30", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T15:37:47", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:37:58", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "karan", "LogonType": 3, "IpAddress": "10.20.4.26"}
+{"TimeCreated": "2026-12-14T15:38:00", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:38:37", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T15:43:28", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T15:49:32", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T15:49:56", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T15:52:03", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "nisha", "LogonType": 3, "IpAddress": "10.20.4.21"}
+{"TimeCreated": "2026-12-14T15:53:06", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T15:56:23", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T15:56:34", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T15:57:57", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "meera", "LogonType": 3, "IpAddress": "10.20.4.13"}
+{"TimeCreated": "2026-12-14T15:58:38", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T15:58:49", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T15:59:18", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T16:04:41", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T16:05:46", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T16:06:27", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:08:24", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:10:20", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:10:46", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "meera", "LogonType": 3, "IpAddress": "10.20.4.13"}
+{"TimeCreated": "2026-12-14T16:10:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "ananya", "LogonType": 3, "IpAddress": "10.20.4.17"}
+{"TimeCreated": "2026-12-14T16:12:08", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:12:37", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T16:13:37", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:14:39", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T16:18:35", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:19:34", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:20:47", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T16:23:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T16:23:45", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:28:03", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:31:07", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "kabir", "LogonType": 3, "IpAddress": "10.20.4.16"}
+{"TimeCreated": "2026-12-14T16:32:13", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T16:33:01", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T16:34:08", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T16:34:12", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:34:50", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rahul", "LogonType": 3, "IpAddress": "10.20.4.22"}
+{"TimeCreated": "2026-12-14T16:37:35", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "pooja", "LogonType": 3, "IpAddress": "10.20.4.25"}
+{"TimeCreated": "2026-12-14T16:37:53", "EventID": 4688, "Computer": "WS-11", "TargetUserName": "nisha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T16:38:27", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T16:39:25", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T16:44:23", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T16:48:01", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T16:48:51", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T16:49:32", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T16:54:33", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T16:55:07", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:55:17", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T16:55:37", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:56:30", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T16:56:31", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T16:58:00", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "tara", "LogonType": 3, "IpAddress": "10.20.4.23"}
+{"TimeCreated": "2026-12-14T16:58:11", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T16:58:17", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rahul", "LogonType": 3, "IpAddress": "10.20.4.22"}
+{"TimeCreated": "2026-12-14T16:59:28", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "rohan", "LogonType": 3, "IpAddress": "10.20.4.14"}
+{"TimeCreated": "2026-12-14T16:59:50", "EventID": 4688, "Computer": "WS-14", "TargetUserName": "priya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:00:27", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "divya", "LogonType": 3, "IpAddress": "10.20.4.27"}
+{"TimeCreated": "2026-12-14T17:01:12", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:01:31", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T17:02:35", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:04:37", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:05:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sneha", "LogonType": 3, "IpAddress": "10.20.4.15"}
+{"TimeCreated": "2026-12-14T17:05:49", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T17:06:36", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:06:48", "EventID": 4688, "Computer": "WS-07", "TargetUserName": "ananya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:07:15", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "neel", "LogonType": 3, "IpAddress": "10.20.4.28"}
+{"TimeCreated": "2026-12-14T17:09:03", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T17:09:14", "EventID": 4688, "Computer": "WS-06", "TargetUserName": "kabir", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:09:45", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:09:46", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T17:09:55", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:11:38", "EventID": 4688, "Computer": "WS-18", "TargetUserName": "neel", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:12:42", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T17:15:17", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T17:17:12", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "aman", "LogonType": 3, "IpAddress": "10.20.4.11"}
+{"TimeCreated": "2026-12-14T17:17:24", "EventID": 4688, "Computer": "WS-03", "TargetUserName": "meera", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:18:58", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:19:08", "EventID": 4688, "Computer": "WS-05", "TargetUserName": "sneha", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T17:19:18", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sameer", "LogonType": 3, "IpAddress": "10.20.4.30"}
+{"TimeCreated": "2026-12-14T17:19:22", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "priya", "LogonType": 3, "IpAddress": "10.20.4.24"}
+{"TimeCreated": "2026-12-14T17:19:58", "EventID": 4688, "Computer": "WS-10", "TargetUserName": "dev", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:21:08", "EventID": 4688, "Computer": "WS-13", "TargetUserName": "tara", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:21:54", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "meera", "LogonType": 3, "IpAddress": "10.20.4.13"}
+{"TimeCreated": "2026-12-14T17:24:03", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:25:42", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T17:26:06", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "dev", "LogonType": 3, "IpAddress": "10.20.4.20"}
+{"TimeCreated": "2026-12-14T17:27:14", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:29:05", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:30:44", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:32:40", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:33:02", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:35:22", "EventID": 4688, "Computer": "WS-09", "TargetUserName": "isha", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T17:35:28", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "dev", "LogonType": 3, "IpAddress": "10.20.4.20"}
+{"TimeCreated": "2026-12-14T17:40:51", "EventID": 4688, "Computer": "WS-02", "TargetUserName": "arjun", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T17:42:39", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T17:42:52", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "sameer", "LogonType": 3, "IpAddress": "10.20.4.30"}
+{"TimeCreated": "2026-12-14T17:43:51", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T17:47:22", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:49:57", "EventID": 4688, "Computer": "WS-16", "TargetUserName": "karan", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T17:50:35", "EventID": 4688, "Computer": "WS-15", "TargetUserName": "pooja", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T17:51:14", "EventID": 4688, "Computer": "WS-17", "TargetUserName": "divya", "NewProcessName": "excel.exe", "ParentProcessName": "explorer.exe", "CommandLine": "excel.exe"}
+{"TimeCreated": "2026-12-14T17:51:18", "EventID": 4688, "Computer": "WS-01", "TargetUserName": "aman", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T17:55:59", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "arjun", "LogonType": 3, "IpAddress": "10.20.4.12"}
+{"TimeCreated": "2026-12-14T17:58:00", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T18:02:42", "EventID": 4688, "Computer": "WS-04", "TargetUserName": "rohan", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T18:05:27", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "teams.exe", "ParentProcessName": "explorer.exe", "CommandLine": "teams.exe"}
+{"TimeCreated": "2026-12-14T18:05:43", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T18:08:37", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "vikram", "LogonType": 3, "IpAddress": "10.20.4.18"}
+{"TimeCreated": "2026-12-14T18:12:13", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "riya", "LogonType": 3, "IpAddress": "10.20.4.29"}
+{"TimeCreated": "2026-12-14T18:15:24", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T18:18:24", "EventID": 4688, "Computer": "WS-08", "TargetUserName": "vikram", "NewProcessName": "winword.exe", "ParentProcessName": "explorer.exe", "CommandLine": "winword.exe"}
+{"TimeCreated": "2026-12-14T18:19:03", "EventID": 4688, "Computer": "WS-12", "TargetUserName": "rahul", "NewProcessName": "code.exe", "ParentProcessName": "explorer.exe", "CommandLine": "code.exe"}
+{"TimeCreated": "2026-12-14T18:24:42", "EventID": 4688, "Computer": "WS-19", "TargetUserName": "riya", "NewProcessName": "outlook.exe", "ParentProcessName": "explorer.exe", "CommandLine": "outlook.exe"}
+{"TimeCreated": "2026-12-14T18:27:38", "EventID": 4688, "Computer": "WS-20", "TargetUserName": "sameer", "NewProcessName": "chrome.exe", "ParentProcessName": "explorer.exe", "CommandLine": "chrome.exe"}
+{"TimeCreated": "2026-12-14T19:05:10", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T20:05:10", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T21:05:34", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T22:05:42", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
+{"TimeCreated": "2026-12-14T23:05:22", "EventID": 4624, "Computer": "FS-02", "TargetUserName": "svc_backup", "LogonType": 5, "IpAddress": "-"}
