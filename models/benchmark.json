@@ -1,0 +1,31 @@
+{
+  "dataset": "KDD Cup 1999 (10% sample, duplicates removed)",
+  "model": "Isolation Forest, trained on normal traffic only",
+  "train_rows": 52699,
+  "test_normal": 17567,
+  "test_attacks": 57754,
+  "precision": 0.9963,
+  "recall": 0.9421,
+  "f1": 0.9684,
+  "false_alarm_rate": 0.0116,
+  "roc_auc": 0.9945,
+  "average_precision": 0.9984,
+  "recall_by_family": {
+    "dos": {
+      "recall": 0.9584,
+      "count": 54572
+    },
+    "probe": {
+      "recall": 0.9296,
+      "count": 2131
+    },
+    "r2l": {
+      "recall": 0.1081,
+      "count": 999
+    },
+    "u2r": {
+      "recall": 0.4038,
+      "count": 52
+    }
+  }
+}
