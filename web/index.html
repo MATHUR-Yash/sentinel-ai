@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SentinelAI</title>
+<meta name="description" content="An AI security analyst: rules and anomaly detection on real log files, with incident reports that cite their evidence.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="/favicon.svg" width="42" height="42" alt="">
+    <div><h1>SentinelAI</h1><p>AI security analyst</p></div>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <button type="button" data-view="live" aria-current="page">Live</button>
+    <button type="button" data-view="hunt">Hunt</button>
+    <button type="button" data-view="model">Model</button>
+    <button type="button" data-view="upload">Your logs</button>
+  </nav>
+  <span class="chip" id="conn">Connecting</span>
+</header>
+
+<main>
+<section id="view-live">
+  <div class="bar">
+    <div class="clock"><small>Incident clock</small><b id="clock">00:00:00</b></div>
+    <div class="threat"><small>Threat level</small><b id="threatTxt">Low</b><span class="tbar"><i id="tfill"></i></span></div>
+    <span class="chip">Simulated company, real detection</span>
+    <span class="chip" id="mode">Starting</span>
+    <div class="ctl">
+      <button class="btn" id="btnPause" type="button">Pause</button>
+      <button class="btn" id="btnSpeed" type="button" aria-label="Playback speed">1×</button>
+      <button class="btn pri" id="btnReplay" type="button">Replay the day</button>
+    </div>
+  </div>
+  <div class="grid">
+    <section class="card alerts" aria-label="Alert queue">
+      <div class="ch"><h2>Alert queue</h2><small>ranked by risk</small></div>
+      <ul id="list"></ul>
+      <p class="empty" id="empty">No open alerts. Watching the logs.</p>
+      <div class="noise"><i></i><div><b id="noise">0</b> events checked, <b id="nAlerts">0</b> worth an alert</div></div>
+    </section>
+    <section class="center">
+      <div class="card kill"><h2 class="cap">Attack stages (MITRE ATT&amp;CK)</h2><div class="chain" id="chain"></div></div>
+      <div class="card graphCard">
+        <div class="ch"><h2>Attack path</h2><div class="leg">
+          <span><i style="background:#4cc9f0"></i>Normal</span><span><i style="background:#ffb547"></i>Suspicious</span>
+          <span><i style="background:#ff5d6c"></i>Compromised</span><span><i style="background:#9a8cff"></i>Contained</span></div></div>
+        <div class="cv"><canvas id="graph" role="img" aria-label="Network map showing which machines the attack has reached"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="ch"><h2>Anomaly score</h2><b id="ascore">0.00</b></div>
+        <div class="cv a"><canvas id="anom" role="img" aria-label="Anomaly score over time with the alert threshold"></canvas></div>
+      </div>
+    </section>
+    <section class="card ai" aria-label="AI analyst">
+      <div class="who"><div class="orb" aria-hidden="true"></div><div><h2>SentinelAI analyst</h2><p id="aiState" aria-live="polite">Watching the logs</p></div></div>
+      <div class="incs" id="incs"></div>
+      <h3 class="lbl">Incident summary</h3>
+      <div class="sum" id="sum"></div>
+      <div class="conf"><span>Confidence</span><b id="confv">0%</b><i><u id="conff"></u></i></div>
+      <h3 class="lbl">Evidence from the logs</h3>
+      <ul class="evid" id="evid"></ul>
+      <div id="acts"></div>
+    </section>
+    <section class="card logs" aria-label="Log stream">
+      <div class="ch"><h2>Live log stream</h2><small>a sample of each moment; every line is scored by the model</small></div>
+      <div id="logbox"></div>
+    </section>
+  </div>
+</section>
+
+<section id="view-hunt" hidden>
+  <div class="card">
+    <div class="ch"><h2>Threat hunting</h2><small id="huntCount"></small></div>
+    <form class="filters" id="huntForm">
+      <input id="hq" type="search" maxlength="100" placeholder="Search: priya, powershell, 45.33.12.9" aria-label="Search events">
+      <select id="hs" aria-label="Log source"><option value="">All sources</option><option value="linux">Linux</option><option value="windows">Windows</option><option value="firewall">Firewall</option></select>
+      <select id="he" aria-label="Event type"><option value="">All events</option></select>
+      <button class="btn pri">Search</button>
+    </form>
+    <div class="tableWrap"><table><thead><tr><th>Time</th><th>Event</th><th>Machine</th><th>User</th><th>Details</th><th>Anomaly</th><th>Log line</th></tr></thead><tbody id="huntRows"></tbody></table></div>
+    <button class="btn" id="huntMore" type="button" hidden>Show more</button>
+  </div>
+</section>
+
+<section id="view-model" hidden>
+  <div class="card">
+    <div class="ch"><h2>How good is the anomaly model?</h2></div>
+    <p class="lead" id="benchIntro"></p>
+    <div class="stats" id="stats"></div>
+    <h3 class="lbl">Share of each attack type caught</h3>
+    <div id="fams"></div>
+    <p class="note" id="benchNote"></p>
+  </div>
+  <div class="card">
+    <div class="ch"><h2>How a log line becomes an incident</h2></div>
+    <ol class="steps">
+      <li><b>Parse.</b> Linux, Windows and firewall logs become one timeline with one set of columns.</li>
+      <li><b>Detect.</b> Nine rules look for known attack patterns, each tied to a MITRE ATT&amp;CK technique.</li>
+      <li><b>Score.</b> An Isolation Forest trained only on normal days measures how unusual each machine's current 10 minutes are.</li>
+      <li><b>Join.</b> Alerts that share a machine, account or outside address within two hours become one incident.</li>
+      <li><b>Explain.</b> The analyst writes the story. Code rejects any AI report whose citations or numbers are not in the logs.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="view-upload" hidden>
+  <div class="card">
+    <div class="ch"><h2>Check your own logs</h2></div>
+    <p class="lead">Add one or more files, up to 2 MB each. They are analysed in memory and not stored. Use logs you are allowed to share.</p>
+    <form id="upForm" class="drops">
+      <label>Linux SSH log<small>auth.log</small><input type="file" name="auth" accept=".log,.txt"></label>
+      <label>Windows events<small>JSON lines</small><input type="file" name="windows" accept=".jsonl,.json,.txt"></label>
+      <label>Firewall flows<small>CSV: time, src_ip, dst_ip, dst_port, action, bytes_out</small><input type="file" name="firewall" accept=".csv"></label>
+      <button class="btn pri">Analyse</button>
+    </form>
+    <p class="note">The rules run on any network. The anomaly model is trained on the sample company, so it does not raise alerts here.</p>
+    <div id="upOut" aria-live="polite"></div>
+  </div>
+</section>
+</main>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
