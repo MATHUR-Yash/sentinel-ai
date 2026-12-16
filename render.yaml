@@ -1,0 +1,14 @@
+# One-click deployment on Render (free plan): https://render.com
+services:
+  - type: web
+    name: sentinelai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/prepare.py
+    startCommand: uvicorn server.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: ANTHROPIC_API_KEY   # optional: leave empty to use the built-in report writer
+        sync: false
