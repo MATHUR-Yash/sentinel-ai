@@ -6,7 +6,9 @@ The live dashboard replays one day at a simulated 20-person company with two hid
 
 **[Open the live site](https://sentinelai-ud0h.onrender.com)** (the first visit can take about a minute while the free server wakes up)
 
-**[Watch the 73-second demo](docs/demo.mp4)**
+![SentinelAI replaying the day: alerts appear, attack stages light up and the analyst writes its report](docs/demo.gif)
+
+*The demo above plays at double speed. [Download the full 73-second video](https://github.com/MATHUR-Yash/sentinel-ai/raw/main/docs/demo.mp4).*
 
 ## Run it
 
